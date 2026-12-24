@@ -30,7 +30,7 @@ Tất cả những gì bạn có là giao diện trang chủ bóng bẩy và m�
 ### 2. Khởi chạy lab
 
 ```bash
-git clone <repo_url> basic-auth-lugx
+git clone https://github.com/bananoname/Brute-the-Gate-Basic-Auth-Edition.git basic-auth-lugx
 cd basic-auth-lugx
 docker-compose up --build
 ```
